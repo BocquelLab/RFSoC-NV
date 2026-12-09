@@ -1,0 +1,4 @@
+# Scripts copied to the RFSoC board (run by /bin/sh = dash): keep Unix line endings in the working copy too.
+startup/*.sh text eol=lf
+startup/*.sh.orig-* text eol=lf
+startup/*.py text eol=lf
